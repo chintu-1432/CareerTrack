@@ -433,11 +433,11 @@ While Code0 generated the implementation, the following should be independently 
 
 ## 📄 License
 
-This project is created for the Frigga Cloud Software Developer Intern technical assessment.
+
 
 ## 👨‍💻 Author
 
-Developed with ❤️ using Code0 AI assistance for the Frigga Cloud technical assessment.
+Developed with ❤️ By Appaneni Mallaiah Chowdary
 
 ---
 
